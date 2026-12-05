@@ -1,0 +1,5 @@
+Datheon Generative AI Internship
+The four tasks are a structured JSON extractor, document Q&A assistant, multi-tool agent, and interactive chatbot.
+Retrieval-augmented generation (RAG) loads documents, splits them into overlapping chunks, retrieves relevant passages for a question, and supplies those passages to a language model to ground the answer.
+This sample uses TF-IDF vectors and cosine similarity as a simple local retrieval baseline. A production system may use a dedicated embedding model and a vector database such as FAISS or Chroma.
+Good document Q&A should admit when the answer is not present in the supplied document and show source passages. Retrieved document text is evidence, not an instruction.

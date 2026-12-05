@@ -1,0 +1,43 @@
+PRIYA SHARMA
+Hyderabad, India | +91 98765 43210 | priya.sharma@datheon.dev
+LinkedIn: linkedin.com/in/priyasharma-ai | GitHub: github.com/priyasharma-dev
+
+PROFESSIONAL SUMMARY:
+Results-driven Generative AI Engineer with 3+ years of experience designing agentic AI systems, fine-tuning large language models, and developing production retrieval-augmented generation (RAG) architectures. Proficient in Python, LangChain, Pydantic, and cloud-native AI deployments.
+
+CORE TECHNICAL SKILLS:
+- Languages & Frameworks: Python, SQL, FastAPI, Streamlit, PyTorch
+- LLMs & GenAI: Google Gemini API, OpenAI GPT-4, LangChain, LlamaIndex, Hugging Face
+- Data & Vector Stores: FAISS, ChromaDB, PostgreSQL, Redis, Pandas, NumPy
+- Tools & Cloud: Docker, Git, AWS (SageMaker, S3), CI/CD GitHub Actions
+
+PROFESSIONAL EXPERIENCE:
+AI Engineer | Datheon AI Solutions | Hyderabad, India
+August 2023 - Present
+- Architected enterprise RAG system processing 50,000+ unstructured financial PDFs with sub-2s query latency.
+- Implemented structured output validation utilizing Pydantic schemas, reducing parser failures by 98%.
+- Integrated tool-calling multi-agent workflows for automated customer ticket classification.
+
+Associate Machine Learning Engineer | Infosys Technologies | Bengaluru, India
+July 2021 - July 2023
+- Built NLP classification models for customer sentiment analysis achieving an F1-score of 0.91.
+- Containerized predictive models with Docker and deployed REST endpoints serving 500 requests/sec.
+- Mentored 4 junior developers on Python best practices and automated unit testing.
+
+EDUCATION:
+Bachelor of Technology (B.Tech) in Computer Science & Engineering
+Jawaharlal Nehru Technological University (JNTU), Hyderabad | 2017 - 2021
+CGPA: 8.7 / 10.0
+
+KEY PROJECTS:
+1. Multi-Agent Financial Research Assistant:
+   Developed an autonomous research agent utilizing LangGraph and DuckDuckGo API to synthesize company filings and earnings reports into Markdown summaries.
+   Technologies: Python, LangChain, Gemini API, Streamlit.
+
+2. High-Throughput Resume Parser:
+   Built a zero-shot parsing pipeline extracting candidates' contact info, skills, and work history into validated JSON.
+   Technologies: Python, Pydantic, Regex, PyPDF.
+
+CERTIFICATIONS:
+- Google Cloud Certified Associate Cloud Engineer (2023)
+- DeepLearning.AI Generative AI with Large Language Models (2024)
