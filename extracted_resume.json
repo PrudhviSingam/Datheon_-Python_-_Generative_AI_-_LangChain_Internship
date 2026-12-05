@@ -1,0 +1,94 @@
+{
+  "document_type": "resume",
+  "full_name": "PRIYA SHARMA",
+  "email": "priya.sharma@datheon.dev",
+  "phone": "+91 98765 43210",
+  "location": "Hyderabad, India",
+  "linkedin_or_portfolio": "linkedin.com/in/priyasharma-ai | github.com/priyasharma-dev",
+  "summary": "Results-driven Generative AI Engineer with 3+ years of experience designing agentic AI systems, fine-tuning large language models, and developing production retrieval-augmented generation (RAG) architectures. Proficient in Python, LangChain, Pydantic, and cloud-native AI deployments.",
+  "skills": [
+    "Python",
+    "SQL",
+    "FastAPI",
+    "Streamlit",
+    "PyTorch",
+    "Google Gemini API",
+    "OpenAI GPT-4",
+    "LangChain",
+    "LlamaIndex",
+    "Hugging Face",
+    "FAISS",
+    "ChromaDB",
+    "PostgreSQL",
+    "Redis",
+    "Pandas",
+    "NumPy",
+    "Docker",
+    "Git",
+    "AWS (SageMaker, S3)",
+    "CI/CD GitHub Actions"
+  ],
+  "work_experience": [
+    {
+      "company": "Datheon AI Solutions",
+      "role": "AI Engineer",
+      "start_date": "August 2023",
+      "end_date": "Present",
+      "location": "Hyderabad, India",
+      "responsibilities": [
+        "Architected enterprise RAG system processing 50,000+ unstructured financial PDFs with sub-2s query latency.",
+        "Implemented structured output validation utilizing Pydantic schemas, reducing parser failures by 98%.",
+        "Integrated tool-calling multi-agent workflows for automated customer ticket classification."
+      ]
+    },
+    {
+      "company": "Infosys Technologies",
+      "role": "Associate Machine Learning Engineer",
+      "start_date": "July 2021",
+      "end_date": "July 2023",
+      "location": "Bengaluru, India",
+      "responsibilities": [
+        "Built NLP classification models for customer sentiment analysis achieving an F1-score of 0.91.",
+        "Containerized predictive models with Docker and deployed REST endpoints serving 500 requests/sec.",
+        "Mentored 4 junior developers on Python best practices and automated unit testing."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Jawaharlal Nehru Technological University (JNTU), Hyderabad",
+      "degree": "Bachelor of Technology (B.Tech)",
+      "field_of_study": "Computer Science & Engineering",
+      "graduation_year": "2021",
+      "gpa_or_grade": "CGPA: 8.7 / 10.0"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Multi-Agent Financial Research Assistant",
+      "description": "Developed an autonomous research agent utilizing LangGraph and DuckDuckGo API to synthesize company filings and earnings reports into Markdown summaries.",
+      "technologies": [
+        "Python",
+        "LangChain",
+        "Gemini API",
+        "Streamlit"
+      ],
+      "link": null
+    },
+    {
+      "title": "High-Throughput Resume Parser",
+      "description": "Built a zero-shot parsing pipeline extracting candidates' contact info, skills, and work history into validated JSON.",
+      "technologies": [
+        "Python",
+        "Pydantic",
+        "Regex",
+        "PyPDF"
+      ],
+      "link": null
+    }
+  ],
+  "certifications": [
+    "Google Cloud Certified Associate Cloud Engineer (2023)",
+    "DeepLearning.AI Generative AI with Large Language Models (2024)"
+  ]
+}

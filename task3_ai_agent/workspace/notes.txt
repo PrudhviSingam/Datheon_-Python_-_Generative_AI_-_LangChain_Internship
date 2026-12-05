@@ -1,0 +1,1 @@
+Sample file in the agent workspace. Ask the agent to read notes.txt. Do not place secrets or private files here.
